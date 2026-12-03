@@ -2,21 +2,21 @@
 
 ## Overview
 
-OOP-IMP is an object-oriented extension of the IMP programming language. The language combines traditional imperative programming constructs such as variables, arithmetic expressions, conditional statements and loops with object-oriented concepts including classes, objects, fields and methods. The language is implemented using an Abstract Syntax Tree (AST), a parser and an interpreter written in Python.
+OOP-IMP is an object-oriented extension of the IMP programming language. The language combines traditional imperative programming constructs such as variables, arithmetic expressions, conditional statements and loops with object-oriented concepts including classes, objects, fields and methods and the language uses an Abstract Syntax Tree (AST), a parser and an interpreter written in Python
 
 ## Design Goals
 
 The primary goals of OOP-IMP are:
 
-- Preserve the simplicity of the IMP language.
-- Support procedural and imperative programming constructs.
-- Introduce object-oriented programming features.
-- Demonstrate interpreter and language implementation techniques.
-- Provide a language capable of expressing non-trivial algorithms such as factorial and Fibonacci calculations.
+- Preserve the simplicity of the IMP language
+- Support procedural and imperative programming constructs
+- Introduce object-oriented programming features
+- Demonstrate interpreter and language implementation techniques
+- Provide a language capable of expressing non-trivial algorithms such as factorial and Fibonacci calculations
 
 ## Data Types
 
-OOP-IMP currently supports the following data types:
+OOP-IMP currently supports the listed data types:
 
 - Integer values
 - Boolean values
@@ -24,9 +24,9 @@ OOP-IMP currently supports the following data types:
 
 Examples:
 
-42
+23, 7
 
-True
+True, False
 
 new Counter
 
@@ -34,7 +34,7 @@ new Counter
 
 ### Variables
 
-Variables are used to store and retrieve values.
+Variables are used to store and retrieve values
 
 Example:
 
@@ -42,7 +42,7 @@ x := 5
 
 ### Arithmetic Expressions
 
-Arithmetic operations supported by the language include:
+Arithmetic operations supported listed below:
 
 x + y
 
@@ -54,7 +54,7 @@ x / y
 
 ### Comparison Expressions
 
-Comparison operators supported by the language include:
+Comparison operators supported listed below:
 
 x > y
 
@@ -118,13 +118,13 @@ c.value
 
 ### Method Invocation
 
-Object methods can be invoked using dot notation followed by parentheses:
+Object methods can be called using dot notation followed by brackets:
 
 c.increment()
 
 ### Class Structure
 
-Classes consist of a class name, a collection of fields and a collection of methods. Objects are created from class definitions and maintain their own internal state.
+Classes consist of a class name, a collection of fields and a collection of methods and objects are created from class definitions and maintain their own internal state
 
 ## Execution Model
 
@@ -136,19 +136,15 @@ Programs written in OOP-IMP are processed in three stages:
 
 Program execution follows the process:
 
-Source Program
-    ↓
-Parser
-    ↓
-Abstract Syntax Tree
-    ↓
-Interpreter
-    ↓
-Program Result
+1. Source Program
+2. Parser
+3. Abstract Syntax Tree
+4. Interpreter
+5. Program Result
 
 ## Example Programs
 
-The language has been used to implement the following example programs:
+The language has been used to implement these example programs:
 
 - Addition
 - Half
@@ -157,8 +153,6 @@ The language has been used to implement the following example programs:
 - Counter Object Demonstration
 
 ## Current Limitations
-
-The current implementation:
 
 - Supports integer arithmetic only
 - Does not support inheritance
